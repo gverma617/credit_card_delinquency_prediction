@@ -76,12 +76,21 @@ Both models achieve cross-validated AUC ~0.46, consistent with a synthetically g
 
 ---
 
+## Dashboard
+
+Interactive risk analysis dashboard built in Tableau Public — delinquency rates by employment status and card type, credit utilisation vs debt-to-income scatter, and missed payments distribution.
+
+[View Dashboard on Tableau Public](https://public.tableau.com/app/profile/garima.verma8201/viz/CreditCardDelinquencyPrediction/CreditCardDelinquency-RiskAnalysis)
+
+---
+
 ## Tech Stack
 
 - Python 3.10
 - pandas, NumPy
 - scikit-learn
 - Matplotlib, Seaborn
+- Tableau Public
 
 ---
 
